@@ -1,0 +1,106 @@
+# Operations Log — Append Only
+# Format: <ISO timestamp> | <agent-name> | <operation> | <status> | <details>
+2026-03-08T10:11:18Z | hook | file-written |
+2026-03-08T10:11:57Z | hook | file-written |
+2026-03-08T10:12:31Z | hook | file-written |
+2026-03-08T10:13:49Z | system | subagent-completed
+2026-03-08T10:16:05Z | system | subagent-completed
+2026-03-08T15:47:50Z | ceo | dispatch-pm | started | Creating artifacts/prd-salary-calc-mvp.md from full PRD
+2026-03-08T15:48:30Z | product-manager | prd-created | success | artifacts/prd-salary-calc-mvp.md
+2026-03-08T10:20:15Z | hook | file-written |
+2026-03-08T10:20:26Z | hook | file-written |
+2026-03-08T10:20:41Z | hook | file-written |
+2026-03-08T10:20:56Z | system | subagent-completed
+2026-03-08T15:51:30Z | ceo | dispatch-designer | started | Creating artifacts/design-salary-calc-mvp.md from PM artifact
+2026-03-08T10:26:35Z | hook | file-written |
+2026-03-08T16:10:00Z | designer | design-spec | success | artifacts/design-salary-calc-mvp.md
+2026-03-08T10:26:50Z | hook | file-written |
+2026-03-08T10:27:10Z | system | subagent-completed
+2026-03-08T15:57:20Z | ceo | dispatch-engineer | started | Building MVP app in src/ from PM + designer artifacts
+2026-03-08T15:57:20Z | ceo | dispatch-copywriter | started | Creating copy-salary-calc-ui.md from PM + designer artifacts
+2026-03-08T10:30:55Z | hook | file-written |
+2026-03-08T10:31:17Z | hook | file-written |
+2026-03-08T16:45:00Z | copywriter | copy-spec | success | artifacts/copy-salary-calc-ui.md
+2026-03-08T10:31:27Z | hook | file-written | 
+2026-03-08T10:31:49Z | system | subagent-completed
+2026-03-08T10:32:04Z | hook | file-written | 
+2026-03-08T10:32:16Z | hook | file-written | 
+2026-03-08T10:32:32Z | hook | file-written | 
+2026-03-08T10:32:46Z | hook | file-written | 
+2026-03-08T10:32:53Z | hook | file-written | 
+2026-03-08T10:33:13Z | hook | file-written | 
+2026-03-08T10:33:20Z | hook | file-written | 
+2026-03-08T10:33:27Z | hook | file-written | 
+2026-03-08T10:33:35Z | hook | file-written | 
+2026-03-08T10:33:40Z | hook | file-written | 
+2026-03-08T10:33:49Z | hook | file-written | 
+2026-03-08T10:33:57Z | hook | file-written | 
+2026-03-08T10:34:08Z | hook | file-written | 
+2026-03-08T10:34:32Z | hook | file-written | 
+2026-03-08T10:34:47Z | hook | file-written | 
+2026-03-08T10:34:53Z | hook | file-written | 
+2026-03-08T10:35:39Z | hook | file-written | 
+2026-03-08T10:36:03Z | hook | file-written | 
+2026-03-08T10:36:15Z | hook | file-written | 
+2026-03-08T10:36:51Z | hook | file-written | 
+2026-03-08T10:37:09Z | hook | file-written | 
+2026-03-08T10:37:39Z | hook | file-written | 
+2026-03-08T10:37:47Z | hook | file-written | 
+2026-03-08T10:38:56Z | system | subagent-completed
+2026-03-08T10:41:49Z | hook | file-written | 
+[2026-03-08T16:12:40] | software-engineer | write-unit-tests | success | Created 58 unit tests for calculator engine in src/lib/__tests__/calculator.test.ts. All 58 pass. Installed ts-node dev dependency for Jest TS config support.
+2026-03-08T10:42:55Z | system | subagent-completed
+2026-03-08T10:44:10Z | hook | file-written | 
+2026-03-08T16:14:16Z | software-engineer | build-mvp | completed | 23 source files, build passes, 58 tests passing
+2026-03-08T16:14:16Z | copywriter | copy-salary-calc-ui | completed | artifacts/copy-salary-calc-ui.md — tooltips, labels, validation, SEO, disclaimer
+2026-03-08T16:14:16Z | software-engineer | copy-integration | completed | UI copy merged into components
+2026-03-08T16:14:16Z | software-engineer | unit-tests | completed | 58/58 tests passing
+2026-03-08T10:57:07Z | system | subagent-completed
+2026-03-08T11:00:05Z | hook | file-written | 
+2026-03-08T11:00:22Z | hook | file-written | 
+2026-03-08T11:00:30Z | hook | file-written | 
+2026-03-08T11:00:55Z | hook | file-written | 
+2026-03-08T11:01:02Z | hook | file-written | 
+2026-03-08T11:01:11Z | hook | file-written | 
+2026-03-08T11:01:21Z | hook | file-written | 
+2026-03-08T11:01:30Z | hook | file-written | 
+2026-03-08T11:01:39Z | hook | file-written | 
+2026-03-08T11:01:50Z | hook | file-written | 
+2026-03-08T11:02:38Z | hook | file-written | 
+2026-03-08T11:03:08Z | hook | file-written | 
+2026-03-08T11:03:25Z | hook | file-written | 
+2026-03-08T11:03:35Z | hook | file-written | 
+2026-03-08T11:04:34Z | hook | file-written | 
+2026-03-08T11:05:00Z | hook | file-written | 
+2026-03-08T11:05:15Z | hook | file-written | 
+2026-03-08T11:05:38Z | hook | file-written | 
+2026-03-08T11:06:12Z | hook | file-written | 
+[2026-03-08T16:36:39] | software-engineer | ui-redesign-paisa-design-system | success | Redesigned all 19 UI files with Paisa editorial fintech design system. Fonts: Instrument Serif, Plus Jakarta Sans, JetBrains Mono. Dark hero card, warm paper backgrounds, teal/rose/amber accent palette, staggered fade-in animations, rounded-2xl cards, tabular-nums mono font for numbers. Build passed, 60/60 tests passed. No calculation logic modified.
+2026-03-08T11:07:12Z | system | subagent-completed
+2026-03-08T11:11:25Z | system | subagent-completed
+2026-03-08T11:13:11Z | system | subagent-completed
+2026-03-08T11:13:14Z | system | subagent-completed
+2026-03-08T11:16:02Z | system | subagent-completed
+2026-03-08T11:16:28Z | hook | file-written | 
+2026-03-08T11:17:07Z | CEO | dispatch | software-engineer | Minimalist UI redesign — reduce InputPanel clutter per approved plan
+2026-03-08T11:18:07Z | hook | file-written | 
+2026-03-08T11:18:37Z | hook | file-written | 
+2026-03-08T11:19:33Z | hook | file-written | 
+2026-03-08T11:19:58Z | hook | file-written | 
+[2026-03-08T16:50:36] | software-engineer | ui-redesign-minimize-input-clutter | success | Implemented 6 UI changes: restructured InputPanel with CTC+button at top and 3 collapsible sections, added CSS grid animation to CollapsibleSection, moved helpText to tooltip in NumberInput, narrowed left column to 380px, removed SummaryStats from ResultsPanel, added auto-expand on desktop for BreakdownTable. Build passes, all 60 tests pass.
+2026-03-08T11:21:01Z | system | subagent-completed
+2026-03-08T11:25:40Z | system | subagent-completed
+2026-03-08T11:29:36Z | system | subagent-completed
+2026-03-08T11:30:22Z | hook | file-written | 
+[2026-03-08T17:03:56] | software-engineer | Phase 1 Visual Polish UX | completed | 1A: CTC preset pills, 1B: better empty state with Try 15L button, 1C: removed forward calculate button, 1D: value-change flash animations, 1E: verified existing animations. Build OK, 60/60 tests pass.
+2026-03-08T11:34:10Z | system | subagent-completed
+2026-03-08T11:34:38Z | hook | file-written | 
+[2026-03-08T17:05:27] | software-engineer | Phase 2 Mobile UX | success | Implemented StickyTakeHomeBar component, added results-section id, added pb-16 mobile padding, improved CollapsibleSection touch targets (py-4, min-h-48px)
+2026-03-08T11:35:37Z | system | subagent-completed
+2026-03-08T11:37:08Z | hook | file-written | 
+[2026-03-08T17:08:29] | software-engineer | implement-phase-3-explainable-numbers | success | Added getSlabBreakdown() to calculator.ts, SlabDetail interface exported. BreakdownTable.tsx: added explanation field to rows, expandable explanation UI with CSS grid-rows animation, tax slab mini-table, "?" icon on explainable rows. Threaded state prop through ResultsPanel. 8 new tests for getSlabBreakdown, all 68 tests pass, build succeeds.
+2026-03-08T11:38:47Z | system | subagent-completed
+2026-03-08T11:40:12Z | hook | file-written | 
+2026-03-08T11:40:51Z | hook | file-written | 
+[2026-03-08T17:13:03] | software-engineer | implement-phase-4-compare-mode | success | Added compare offers mode: CalculatorModeTabs (3rd tab), CompareInputPanel (side-by-side CTC inputs with shared settings), CompareResultsPanel (hero cards + diff summary + breakdown table), URL state (mode=c&ctc2 params), page.tsx (compare state + auto-calc). Build passes.
+2026-03-08T11:43:19Z | system | subagent-completed

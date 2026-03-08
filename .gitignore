@@ -1,0 +1,33 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Logs (operations.log is tracked intentionally)
+*.log
+!staging/operations.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime
+.cache/
+.tmp/

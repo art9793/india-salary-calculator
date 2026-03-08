@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-page: #faf8f5;
+    --bg-card: #ffffff;
+    --bg-hero: #0f172a;
+    --bg-input: #fefdfb;
+    --text-primary: #1a1a2e;
+    --text-secondary: #64748b;
+    --text-muted: #94a3b8;
+    --accent-money: #0d9488;
+    --accent-tax: #e11d48;
+    --accent-epf: #f59e0b;
+    --accent-blue: #3b82f6;
+    --accent-gold: #d97706;
+    --border: #e8e4de;
+  }
+
+  * {
+    border-color: var(--border);
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes grow-width {
+    from { width: 0%; }
+  }
+
+  @keyframes count-up-pulse {
+    0% { opacity: 0.6; transform: scale(0.98); }
+    50% { opacity: 1; transform: scale(1.01); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+
+  .animate-fade-in-up {
+    animation: fade-in-up 0.4s ease-out forwards;
+  }
+
+  .animate-grow {
+    animation: grow-width 0.8s ease-out forwards;
+  }
+
+  .animate-number {
+    animation: count-up-pulse 0.3s ease-out;
+  }
+
+  .stagger-1 { animation-delay: 0.05s; }
+  .stagger-2 { animation-delay: 0.1s; }
+  .stagger-3 { animation-delay: 0.15s; }
+  .stagger-4 { animation-delay: 0.2s; }
+  .stagger-5 { animation-delay: 0.25s; }
+
+  @keyframes value-flash {
+    0% { background-color: rgba(20, 184, 166, 0.2); }
+    100% { background-color: transparent; }
+  }
+
+  .value-changed {
+    animation: value-flash 600ms ease-out;
+  }
+
+  /* Hide scrollbar for preset buttons */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
